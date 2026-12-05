@@ -67,7 +67,7 @@
 	org-startup-folded 'content
 	project-mode-line t
 	ring-bell-function 'ignore
-	scroll-conservatively 1  ; Scroll one line at a time
+	scroll-conservatively 101  ; Scroll one line at a time
 	scroll-margin 8
 	sentence-end-double-space nil
 	tab-bar-show 1)
