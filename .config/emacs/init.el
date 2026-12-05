@@ -91,6 +91,7 @@
 	dired-preview-delay 0
 	ef-themes-bold-constructs t
 	ef-themes-italic-constructs t
+	elfeed-search-filter "@6months"
 	ledger-default-date-format "%Y-%m-%d"
 	logos-hide-fringe t
 	logos-hide-mode-line t
