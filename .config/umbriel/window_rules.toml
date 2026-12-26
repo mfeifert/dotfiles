@@ -23,7 +23,7 @@ blur = true
 blur_optimized = false
 
 [[window_rule]]
-match.app_id = ["^org.mozilla.firefox$", "^emacs$", "^chromium-browser"]
+match.app_id = ["^firefox$", "^org.mozilla.firefox$", "^emacs$", "^chromium-browser"]
 default_scrolling_extent = 0.667
 
 [[window_rule]]
