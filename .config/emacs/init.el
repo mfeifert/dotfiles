@@ -5,7 +5,7 @@
 (modify-frame-parameters nil '((undecorated t)))
 (setq custom-file (locate-user-emacs-file "custom.el"))
 (load custom-file :no-error-if-file-is-missing)
-(load "~/vc/dotfiles-private/init-private.el")
+(load "~/Projects/dotfiles-private/init-private.el")
 
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
 

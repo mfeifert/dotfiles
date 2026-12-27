@@ -13,17 +13,17 @@ unset -f command_not_found_handle
 # magenta=$(tput setaf 5)
 # reset=$(tput sgr0)
 PS1='$(tput bold setaf 5)\W $(tput sgr0 bold)\$ $(tput sgr0)'
-export AWKPATH="$HOME/vc/scripts"
+export AWKPATH="$HOME/Projects/scripts"
 export BAT_THEME="ansi"
-export DATA_DIR="$HOME/docs/data"
+export DATA_DIR="$HOME/Documents/data"
 export EDITOR="nvim"
-export GOPATH="$HOME/vc/go"
-export LEDGER_FILE="$HOME/docs/finance/current_year.ledger"
+export GOPATH="$HOME/Projects/go"
+export LEDGER_FILE="$HOME/Documents/finance/current_year.ledger"
 export MANPAGER="sh -c 'col --spaces --no-backspaces | bat --plain --language man'"
 export MANROFFOPT="-c"
-export NOTES_DIR="$HOME/docs/notes"
-export PATH="$HOME/vc/scripts:$PATH"
-export PATH="$HOME/vc/scripts-private:$PATH"
+export NOTES_DIR="$HOME/Documents/notes"
+export PATH="$HOME/Projects/scripts:$PATH"
+export PATH="$HOME/Projects/scripts-private:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$GOPATH/bin:$PATH"
 export SHOWS_MEDIA_DIR="$HOME/nfs/video/tv shows"
@@ -50,10 +50,10 @@ alias ll="ls -l"
 alias n="(cd "$NOTES_DIR"; f)"
 alias p="python3 -q"
 alias vim="vimx"
-alias www="(cd "$HOME/vc/www"; f)"
+alias www="(cd "$HOME/Projects/www"; f)"
 
 # Utilities
-alias dot="/usr/bin/git --git-dir=${HOME}/vc/dotfiles/ --work-tree=${HOME}"
+alias dot="/usr/bin/git --git-dir=${HOME}/Projects/dotfiles/ --work-tree=${HOME}"
 alias fza="alias | fzf --no-preview"
 alias fze="env | sort | fzf --no-preview"
 alias fzfonts="fc-list : family | sort | column --table --separator=',' | fzf --no-preview"
@@ -64,7 +64,7 @@ alias pp="ping 1.1.1.1"
 # ledger & hledger
 alias ledger="ledger -f $LEDGER_FILE"
 alias hledger="hledger --pretty --strict"
-alias hla="hledger -f ~/docs/finance/master.ledger"      # hledger all
+alias hla="hledger -f ~/Documents/finance/master.ledger" # hledger all
 alias reg="hledger reg -p thismonth"                     # register
 alias bs="clear && hledger bs --drop 1"                  # balance sheet
 alias bsm="bs -M"                                        # balance sheet monthly
@@ -76,7 +76,7 @@ alias isa="hla is --drop 1"                              # income statement all
 alias issa="isa -2"                                      # income statement short all
 
 # Functions
-source $HOME/vc/scripts/task-functions
+source $HOME/Projects/scripts/task-functions
 
 f() {
 	file=$(fzf)

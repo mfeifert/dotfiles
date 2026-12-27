@@ -99,9 +99,9 @@
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 
 # bkmk
-"Mod+Backslash"           = "spawn ~/vc/scripts/bkmk-shortcut o"
-"Mod+Shift+Backslash"     = "spawn ~/vc/scripts/bkmk-shortcut n"
-"Mod+Alt+Backslash"       = "spawn ~/vc/scripts/bkmk-shortcut o y"
-"Mod+Alt+Shift+Backslash" = "spawn ~/vc/scripts/bkmk-shortcut n y"
-"Mod+Alt+C"               = "spawn ~/vc/scripts/bkmk c"
+"Mod+Backslash"           = "spawn ~/Projects/scripts/bkmk-shortcut o"
+"Mod+Shift+Backslash"     = "spawn ~/Projects/scripts/bkmk-shortcut n"
+"Mod+Alt+Backslash"       = "spawn ~/Projects/scripts/bkmk-shortcut o y"
+"Mod+Alt+Shift+Backslash" = "spawn ~/Projects/scripts/bkmk-shortcut n y"
+"Mod+Alt+C"               = "spawn ~/Projects/scripts/bkmk c"
 
