@@ -45,8 +45,8 @@
 "Mod+M"           = { action = "window-toggle-maximize-to-edges", repeat = false }
 "Mod+F"           = { action = "window-toggle-fullscreen",        repeat = false }
 "Mod+Ctrl+F"      = { action = "window-toggle-maximize",          repeat = false }
-"Mod+R"           =            "window-cycle-primary-extent-back"
-"Mod+Shift+R"     =            "window-cycle-primary-extent"
+"Mod+Semicolon"   =            "window-cycle-primary-extent-back"
+"Mod+Shift+Semicolon" =        "window-cycle-primary-extent"
 "Mod+Comma"       =            "window-consume-left"
 "Mod+Period"      =            "window-consume-right"
 "Mod+W"           = { action = "column-toggle-tabbed",            repeat = false }
