@@ -1,7 +1,7 @@
 # .bashrc
 
-source /etc/bashrc
-source "$HOME/.cargo/env"
+source /etc/bash.bashrc
+# source "$HOME/.cargo/env"
 
 eval "$(fzf --bash)"
 
