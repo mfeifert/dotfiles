@@ -5,8 +5,8 @@
 # mpd config
 # ~/.config/mpd/mpd.conf
 
-mpd_music_dir = /mnt/storage_share/music
-lyrics_directory = /mnt/storage_share/music/lyrics
+mpd_music_dir = ~/Music
+lyrics_directory = ~/Music/Lyrics
 
 visualizer_data_source = /tmp/mpd.fifo
 visualizer_output_name = Visualizer feed
