@@ -7,7 +7,8 @@
 (load custom-file :no-error-if-file-is-missing)
 (load "~/Projects/dotfiles-private/init-private.el")
 
-(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
+(require 'package)
+(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 
 (defun display-startup-echo-area-message ()
   (message nil))
